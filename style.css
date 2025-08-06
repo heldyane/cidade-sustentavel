@@ -1,0 +1,109 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #d0f0e7;
+  margin: 20px;
+  text-align: center;
+}
+h1, h2 {
+  color: #2a7a4a;
+}
+.city {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin-top: 30px;
+}
+.building, .park, .solar-panel, .sanitation {
+  width: 150px;
+  height: 180px;
+  border-radius: 15px;
+  box-shadow: 0 0 8px rgba(0,0,0,0.15);
+  padding: 15px;
+  background: #ffffffdd;
+}
+.building {
+  background: #f7f3e9;
+}
+.park {
+  background: #a9d18e;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.solar-panel {
+  background: #6aa84f;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.sanitation {
+  background: #4a90e2;
+  color: white;
+  font-weight: bold;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+button {
+  margin-top: 15px;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+button.energy-on {
+  background-color: #4caf50;
+  color: white;
+}
+button.energy-off {
+  background-color: #9e9e9e;
+  color: white;
+}
+button.sanitation-on {
+  background-color: #357ABD;
+  color: white;
+}
+button.sanitation-off {
+  background-color: #9e9e9e;
+  color: white;
+}
+button.park-on {
+  background-color: #4caf50;
+  color: white;
+}
+button.park-off {
+  background-color: #9e9e9e;
+  color: white;
+}
+#status {
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #2a7a4a;
+  min-height: 40px;
+}
+#chartContainer {
+  max-width: 500px;
+  margin: 30px auto 0;
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+}
+#sustainabilityChart {
+  width: 100%;
+  height: 50px;
+}
+#recifeImage {
+  max-width: 600px;
+  width: 90%;
+  border-radius: 10px;
+  margin: 20px auto 0;
+  display: block;
+  box-shadow: 0 0 10px rgba(0,0,0,0.3);
+}

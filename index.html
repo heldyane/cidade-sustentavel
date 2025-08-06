@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Cidade Sustentável com Gráfico Visual</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Simulação de Cidade Sustentável com Gráfico Visual</h1>
+
+  <h2>Foto da Cidade do Recife</h2>
+  <img id="recifeImage" src="https://upload.wikimedia.org/wikipedia/commons/2/25/Recife_-_panoramio.jpg" alt="Cidade do Recife" />
+
+  <div class="city">
+    <div class="building">
+      <h3>Prédio Residencial</h3>
+      <img src="https://img.icons8.com/color/96/000000/house.png" alt="Prédio" />
+      <p>Moradores felizes e conscientes.</p>
+    </div>
+
+    <div class="park" id="parkPanel">
+      <h3>Áreas Verdes</h3>
+      <img id="parkImg" src="https://img.icons8.com/color/96/000000/park-bench.png" alt="Parque" />
+      <button id="togglePark" class="park-on">Remover Áreas Verdes</button>
+    </div>
+
+    <div class="solar-panel" id="solarPanel">
+      <h3>Energia Solar</h3>
+      <img id="solarImg" src="https://img.icons8.com/color/96/000000/solar-panel.png" alt="Painel Solar" />
+      <button id="toggleEnergy" class="energy-on">Desligar Energia</button>
+    </div>
+
+    <div class="sanitation" id="sanitationPanel">
+      <h3>Saneamento Básico</h3>
+      <img id="sanitationImg" src="https://img.icons8.com/color/96/000000/water.png" alt="Saneamento" />
+      <button id="toggleSanitation" class="sanitation-on">Desligar Saneamento</button>
+    </div>
+  </div>
+
+  <div id="status">Status geral da cidade: <span id="cityStatus">Sustentável e saudável</span></div>
+
+  <div id="chartContainer">
+    <canvas id="sustainabilityChart" width="400" height="50"></canvas>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
